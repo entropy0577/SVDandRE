@@ -1,6 +1,6 @@
 import numpy as np
 
-def Reduce(matrix):
+def Reduce(matrix: np.array):
     lead = 0
     rowCount, columnCount = matrix.shape
 
@@ -25,8 +25,6 @@ def Reduce(matrix):
                 matrix[j] = matrix[j] - temp
         lead += 1
     return matrix
-
-
 
 
 
